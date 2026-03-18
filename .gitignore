@@ -1,0 +1,21 @@
+# Altium Designer
+History/
+__Previews/
+Project\ Logs*/
+*.CAM
+*.Cam
+*.BomDoc
+*.PrjPcbStructure
+*.step
+*.apr
+*.APR_LIB
+*.LDP
+*.DRR
+*.EXTREP
+*.REP
+*.drc
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
